@@ -1,11 +1,184 @@
-.banner {
-background-color: darkgreen;
-border: 1px solid blue;
-height: 300px;
-width: auto;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
 }
 
+body{
+    background:#ececec;
+}
 
+.topo{
+    background:#fff;
+    border-bottom:3px solid #005bbb;
+    padding:15px 20px;
+}
 
+.logo{
+    float:left;
+}
 
+.menu{
+    float:right;
+}
+
+.menu a{
+    text-decoration:none;
+    margin-left:15px;
+    padding:8px 12px;
+    font-weight:bold;
+    outline: none;
+}
+
+.menu button{
+    background: white;
+    color: blue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bolder;
+}
+
+.menu button:hover{
+background: blue;
+color: white;
+}
+
+.ativo{
+
+    background:#005bbb;
+    color:#fff;
+    border-radius:4px;
+
+}
+
+.clear{
+    clear:both;
+}
+
+.banner{
+    background:#666;
+    color:#fff;
+    text-align:center;
+    padding:90px;
+    font-size:35pxs
+}
+
+.titulo{
+    text-align:center;
+    margin:40px 0 10px;
+}
+
+.texto{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+
+    justify-content :center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+
+    width:250px;
+    background:#fff;
+    padding:20px;
+    margin:10px;
+    border-radius:10px;
+    box-shadow:0 0 5px #ccc;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3{
+margin: 10px;
+
+}
+
+.card p{
+    font-size: 13px;
+    color: #555;
+}
+
+.botao{
+   margin-top: 10px;
+   padding: 7px 14px;
+   background:green;
+   color: whitesmoke;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+.redes{
+    text-align:center;
+    margin:50px 0;
+}
+
+.caixa{
+    width:500px;
+    background:#fff;
+    margin:120px auto;
+    padding:30px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 0 8px #ccc;
+}
+
+.caixa input,
+.caixa textarea{
+    width:100%;
+    padding:12px;
+    margin-top:12px;
+    border:1px solid #ccc;
+}
+
+.caixa button{
+    width:100%;
+    padding:12px;
+    margin-top:12px;
+    background:#005bbb;
+    color:#fff;
+    border:none;
+}
+
+.rodape{
+    background:#333;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.logo img{
+width: 80px;
+}
+
+.caixa img{
+width: 200px;
+}
+
+.midias{
+    margin-top: 20px;
+    background: #e8e8e8;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+.redes img{
+margin-bottom: 35px;
+}
 
