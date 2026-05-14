@@ -45,12 +45,30 @@ background: blue;
 color: white;
 }
 
-.ativo{
+.login button {
+    background: white;
+color: green;
+border: none;
+padding: 10px 20px;
+border-radius: 5px;
+font-weight: bolder;
+}
 
+.login button:hover {
+background: green;
+color: white;
+}
+
+.ativo {
     background:#005bbb;
     color:#fff;
     border-radius:4px;
+}
 
+.ativo2 {
+    background: green;
+    color: white;
+    border-radius: 4px;
 }
 
 .clear{
@@ -182,3 +200,66 @@ width: 200px;
 margin-bottom: 35px;
 }
 
+.caixa2 {
+    width:300px;
+    background:#fff;
+    margin:110px auto;
+    padding:25px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 0 8px #ccc;
+}
+
+.caixa2 input {
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:1px solid #ccc;device-width
+}
+
+.caixa2 button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #005bbb;
+    color :#fff;
+    border:none;
+}
+
+.caixa2 img {
+   width: 190px;
+}
+
+.banner2 {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 15px 30px;
+   border: none;
+   height: 70px;
+   background-color: blue;
+   color: white;
+   font-size: x-large;
+}
+
+.btn {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+.bemvindo{
+    color: blue;
+    width:350px;
+    height: 120px;
+    background:#fff;
+    padding:20x;
+    border-radius:15px;
+    box-shadow:0 0 5px #ccc;
+    text-align: center;
+    
+}
